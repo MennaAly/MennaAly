@@ -6,7 +6,9 @@
   </picture>
 </a>
 
-Hi, I'm Menna. I'm a senior software engineer who builds product features end to end: React and TypeScript on the frontend, Django, PostgreSQL, Celery and Redis on the backend. I care about the whole path from a user's problem to a fast, observable feature in production.
+Hi, I'm Menna. I'm a Senior Software Engineer who owns features from idea to production: shaping requirements, building React and TypeScript frontends, and working hands-on with Django and PostgreSQL on the backend. I make sure what I build scales and stays fast, from fewer re-renders and lazy loading on the frontend to efficient queries and background processing on the backend, with real-user performance monitoring to catch slowdowns early. I've also modernized legacy systems, migrating pages to React and Vue with safe, gradual rollouts.
+
+I'm an engineer who builds with AI, not just around it: I use my engineering judgment to steer agents through real tasks, from planning a feature to reviewing and testing it.
 
 Right now I'm going deep on **AI engineering**: RAG, agentic systems, and evaluating LLM apps. I'm learning it by building real projects, not just following tutorials.
 
