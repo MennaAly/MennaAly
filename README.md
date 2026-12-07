@@ -10,7 +10,7 @@ Hi, I'm Menna. I'm a Senior Software Engineer who owns features from idea to pro
 
 I'm an engineer who builds with AI, not just around it: I use my engineering judgment to steer agents through real tasks, from planning a feature to reviewing and testing it.
 
-Right now I'm going deep on **AI engineering**: RAG, agentic systems, and evaluating LLM apps. I'm learning it by building real projects, not just following tutorials.
+Right now I'm going deep on **AI engineering**: RAG, agentic systems, and evaluating LLM apps. 
 
 I'm open to **Product Engineer** and **AI Fullstack Engineer** roles. [Get in touch on LinkedIn](https://www.linkedin.com/in/menna-ali/).
 
